@@ -1,4 +1,4 @@
-# PIB Regional Predictor 🇪🇸
+# PIB Regional Predictor
 
 Predicción en tiempo real del PIB regional español utilizando:
 Imágenes satelitales nocturnas (NASA VIIRS)
